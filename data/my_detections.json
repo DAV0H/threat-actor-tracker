@@ -1,0 +1,11 @@
+{
+  "_about": "Techniques I can currently detect, and with which tool. Used by `tracker.py gaps`.",
+  "T1110.001": ["authlog-hunter", "sigma-ssh-rules"],
+  "T1110.003": ["authlog-hunter", "sigma-ssh-rules"],
+  "T1078": ["authlog-hunter", "sigma-ssh-rules"],
+  "T1021.004": ["authlog-hunter", "sigma-ssh-rules"],
+  "T1098.004": ["sigma-ssh-rules"],
+  "T1136.001": ["sigma-ssh-rules"],
+  "T1566.001": ["phishing-analyzer"],
+  "T1566.002": ["phishing-analyzer"]
+}

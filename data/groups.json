@@ -1,0 +1,104 @@
+{
+  "_meta": {
+    "description": "Threat actor profiles mapped to MITRE ATT&CK Enterprise. Technique lists are a representative subset, not the full set; see each group's MITRE page for everything.",
+    "last_reviewed": "2026-12-07",
+    "attack_version": "20"
+  },
+  "groups": [
+    {
+      "id": "G0016",
+      "name": "APT29",
+      "aliases": ["Cozy Bear", "Midnight Blizzard", "NOBELIUM", "The Dukes", "UNC2452", "Dark Halo", "YTTRIUM", "SolarStorm"],
+      "type": "nation-state",
+      "attribution": "Russia - Foreign Intelligence Service (SVR)",
+      "motivation": "Espionage",
+      "targets": ["Government networks in Europe and NATO countries", "Research institutes", "Think tanks"],
+      "notable_operations": [
+        {"year": "2013-2019", "name": "Operation Ghost (MITRE C0023)"},
+        {"year": "2015", "name": "Reported compromise of the Democratic National Committee"},
+        {"year": "2019-2021", "name": "SolarWinds supply-chain compromise (MITRE C0024)"}
+      ],
+      "techniques": ["T1110.003", "T1566.001", "T1566.002", "T1190", "T1059.001", "T1548.002", "T1087.002", "T1098.001", "T1546.003", "T1070.004", "T1003.006", "T1027.003"],
+      "sources": ["https://attack.mitre.org/groups/G0016/"]
+    },
+    {
+      "id": "G0007",
+      "name": "APT28",
+      "aliases": ["Fancy Bear", "Forest Blizzard", "STRONTIUM", "Sofacy", "Sednit", "Pawn Storm", "Tsar Team"],
+      "type": "nation-state",
+      "attribution": "Russia - GRU 85th Main Special Service Center (GTsSS), military unit 26165",
+      "motivation": "Espionage, influence operations",
+      "targets": ["Political campaigns and parties", "Government and military", "Anti-doping agencies", "NATO and OSCE-related organizations"],
+      "notable_operations": [
+        {"year": "2016", "name": "Compromise of the Hillary Clinton campaign, DNC and DCCC"},
+        {"year": "2014-2018", "name": "Operations against WADA, USADA and OPCW (2018 US indictment)"},
+        {"year": "2022-2024", "name": "Nearest Neighbor Campaign (MITRE C0051)"}
+      ],
+      "techniques": ["T1110.001", "T1110.003", "T1566.001", "T1059.001", "T1134.001", "T1098.002", "T1583.001", "T1595.002", "T1557.004", "T1071.001", "T1071.003", "T1560.001"],
+      "sources": ["https://attack.mitre.org/groups/G0007/"]
+    },
+    {
+      "id": "G1015",
+      "name": "Scattered Spider",
+      "aliases": ["Octo Tempest", "UNC3944", "Roasted 0ktapus", "Storm-0875"],
+      "type": "cybercriminal",
+      "attribution": "Native English-speaking cybercriminal group, active since at least 2022; loosely affiliated, many members are teens and young adults",
+      "motivation": "Financial (data theft, extortion, ransomware)",
+      "targets": ["Telecom and technology", "BPO and CRM providers", "Gaming and hospitality", "Retail", "Airlines", "Financial services"],
+      "notable_operations": [
+        {"year": "2022", "name": "0ktapus SMS phishing campaign against Okta users (MITRE C0027)"},
+        {"year": "2023", "name": "MGM Resorts and Caesars Entertainment intrusions"},
+        {"year": "2025", "name": "UK retail attacks on Marks & Spencer, Co-op and Harrods; DragonForce ransomware deployed at M&S"},
+        {"year": "2025", "name": "UK National Crime Agency arrested four suspects (July 2025)"}
+      ],
+      "techniques": ["T1566.004", "T1598.004", "T1621", "T1078", "T1078.004", "T1133", "T1098.005", "T1556.006", "T1003.003", "T1486", "T1567.002"],
+      "sources": ["https://attack.mitre.org/groups/G1015/", "https://www.bleepingcomputer.com/news/security/four-arrested-in-uk-over-mands-co-op-harrods-cyberattacks/"]
+    },
+    {
+      "id": "G1017",
+      "name": "Volt Typhoon",
+      "aliases": ["BRONZE SILHOUETTE", "Vanguard Panda", "DEV-0391", "UNC3236", "Voltzite", "Insidious Taurus"],
+      "type": "nation-state",
+      "attribution": "People's Republic of China (PRC) state-sponsored",
+      "motivation": "Pre-positioning for disruption of critical infrastructure",
+      "targets": ["US critical infrastructure, including Guam"],
+      "notable_operations": [
+        {"year": "2022-2024", "name": "KV Botnet of hijacked small-office routers (MITRE C0035)"},
+        {"year": "2024", "name": "Versa Director zero-day exploitation (MITRE C0039)"}
+      ],
+      "techniques": ["T1190", "T1059.001", "T1059.003", "T1059.004", "T1087.001", "T1087.002", "T1583.003", "T1584.003", "T1071.001", "T1560.001", "T1217", "T1010"],
+      "sources": ["https://attack.mitre.org/groups/G1017/"]
+    },
+    {
+      "id": "G1045",
+      "name": "Salt Typhoon",
+      "aliases": ["OPERATOR PANDA", "RedMike", "GhostEmperor", "UNC5807"],
+      "type": "nation-state",
+      "attribution": "People's Republic of China (PRC) state-backed, active since at least 2019",
+      "motivation": "Espionage",
+      "targets": ["Telecommunications and internet service providers", "Government", "Military", "Network edge devices"],
+      "notable_operations": [
+        {"year": "2024", "name": "Breaches of at least nine US telecommunications companies"},
+        {"year": "2025", "name": "Joint international advisory on worldwide network compromises (August 2025)"}
+      ],
+      "techniques": ["T1190", "T1110.001", "T1110.002", "T1078", "T1021.004", "T1098.004", "T1136.001", "T1059.008", "T1602.002", "T1040", "T1199", "T1572", "T1090.003", "T1070.003", "T1552.001"],
+      "sources": ["https://attack.mitre.org/groups/G1045/", "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/countering-chinese-state-sponsored-actors-compromise-of-networks-worldwide-to-feed-global-espionage-system"]
+    },
+    {
+      "id": "G0032",
+      "name": "Lazarus Group",
+      "aliases": ["HIDDEN COBRA", "Labyrinth Chollima", "Diamond Sleet", "ZINC", "Guardians of Peace", "NICKEL ACADEMY"],
+      "type": "nation-state",
+      "attribution": "North Korea - Reconnaissance General Bureau (RGB). Often used as an umbrella name for several DPRK operators.",
+      "motivation": "Espionage, sabotage, and financial theft (cryptocurrency)",
+      "targets": ["Cryptocurrency exchanges and blockchain firms", "Financial institutions", "Defense and aerospace", "Media and entertainment"],
+      "notable_operations": [
+        {"year": "2014", "name": "Sony Pictures Entertainment wiper attack"},
+        {"year": "2019-2020", "name": "Operation Dream Job fake job offers"},
+        {"year": "2025", "name": "About $1.5 billion stolen from crypto exchange Bybit; FBI attributed it to North Korean \"TraderTraitor\" actors"}
+      ],
+      "techniques": ["T1566.001", "T1566.002", "T1059.001", "T1059.003", "T1547.001", "T1087.002", "T1583.001", "T1561.002", "T1573.001", "T1041", "T1055.001", "T1070.004"],
+      "sources": ["https://attack.mitre.org/groups/G0032/", "https://www.ic3.gov/PSA/2025/psa250226"]
+    }
+  ]
+}
